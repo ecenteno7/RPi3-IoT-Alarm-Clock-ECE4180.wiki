@@ -1,1 +1,3 @@
-## Welcome to the 4180_Final_Project_CenBodDow wiki!
+### RPi3 IoT Alarm Clock
+## ECE 4180 A
+# Brett Bodamer, Erik Centeno, Dallas Downing
