@@ -11,6 +11,7 @@ The goal of this project is to merge components from two major products in order
 ## Components
 
 ### AWS IoT Core
+Being an Internet of Things device, Amazon Web Services IoT Core is the backbone of how it runs. IoT Core runs off of using MQTT as a communication protocol between devices. 
 
 ### Raspberry Pi Foundation Touch Screen
 
