@@ -8,6 +8,7 @@
   * [Raspberry Pi Foundation Touch Screen](https://github.com/ecenteno7/RPi3-IoT-Alarm-Clock-ECE4180/wiki/RPi3-IoT-Alarm-Clock#raspberry-pi-foundation-touch-screen)
   * [JavaScript Controlled GUI](https://github.com/ecenteno7/RPi3-IoT-Alarm-Clock-ECE4180/wiki/RPi3-IoT-Alarm-Clock#javascript-controlled-gui)
   * [Node-Red User Interface](https://github.com/ecenteno7/RPi3-IoT-Alarm-Clock-ECE4180/wiki/RPi3-IoT-Alarm-Clock#node-red-user-interface)
+  * [C Script](https://github.com/ecenteno7/RPi3-IoT-Alarm-Clock-ECE4180/wiki/RPi3-IoT-Alarm-Clock#c-script)
   * [Adafruit 3W Speaker Bonnet](https://github.com/ecenteno7/RPi3-IoT-Alarm-Clock-ECE4180/wiki/RPi3-IoT-Alarm-Clock#adafruit-3w-speaker-bonnet)
   * [Adafruit Neopixel LED Ring](https://github.com/ecenteno7/RPi3-IoT-Alarm-Clock-ECE4180/wiki/RPi3-IoT-Alarm-Clock#adafruit-neopixel-led-ring)
 * [Wiring](https://github.com/ecenteno7/RPi3-IoT-Alarm-Clock-ECE4180/wiki/RPi3-IoT-Alarm-Clock#wiring)
